@@ -13,13 +13,6 @@ void sum_range() {
     (void)acc;
 }
 
-void integer_power() {
-    int base = 2, exp = 8;
-    int power = 1;
-    for (int i = 0; i < exp; ++i) power *= base;
-    (void)power;
-}
-
 void count_zeros() {
     int n = 102030;
     int zeros = 0;
@@ -28,15 +21,18 @@ void count_zeros() {
 }
 
 extern "C" int quiet_orbit();
-extern "C" void lucid_delta();
-extern "C" void silver_willow();
+extern "C" void serene_compass();
+extern "C" void silver_crescent();
+extern "C" void sable_hollow();
+extern "C" void bright_beacon();
 
 int main() {
     sum_squares();
     sum_range();
-    integer_power();
     count_zeros();
-    lucid_delta();
-    silver_willow();
+    serene_compass();
+    silver_crescent();
+    sable_hollow();
+    bright_beacon();
     return quiet_orbit();
 }
